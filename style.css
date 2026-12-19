@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    width: 100%;
+    background: url();
+    background-position: center;
+    background-size: cover;
+    height: 109vh;  
+}
+
+.navbar {
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.icon {
+    height: 70px;
+    width: 200px;
+    float: left;
+}
+
+.logo {
+    color: purple;
+    font-size: 35px;
+    font-family: Arial;
+    float: left;
+    padding-left: 20px;
+    padding-top: 10px;
+      
+}
