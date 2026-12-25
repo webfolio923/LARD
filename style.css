@@ -95,8 +95,8 @@ ul li a:hover {
 .btn {
     cursor: pointer;
     background-color: var(--light-pink);
-    color: var(--marfil);
-    -webkit-text-stroke: 0.70px  var(--red);
+    color: var(--blue);
+    -webkit-text-stroke: 0.70px  var(--deep-purple);
     padding: 15px;
     font-weight: bold;
     position: relative;
@@ -215,13 +215,13 @@ ul li a:hover {
 .features-content h2 {
     font-size: 45px;
     font-weight: bold;
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: var(--deep-purple);
-    font-family: sans-serif;
 }
 
 .features-content p {
     font-size: 17px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .products {
